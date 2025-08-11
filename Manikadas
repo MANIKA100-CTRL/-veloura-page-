@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veloura – Luxury for Every Woman</title>
+  <style>
+    body { margin: 0; font-family: 'Helvetica Neue', sans-serif; background-color: #fff; color: #333; }
+    header { background-color: #6a1b9a; color: white; text-align: center; padding: 20px 10px; }
+    header h1 { margin: 0; font-size: 2.5em; letter-spacing: 2px; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    .slider { position: relative; max-width: 100%; height: 450px; overflow: hidden; }
+    .slides { display: flex; width: 400%; animation: slide 16s infinite; }
+    .slides img { width: 100%; height: 450px; object-fit: cover; }
+    @keyframes slide {
+      0% { margin-left: 0; }
+      20% { margin-left: 0; }
+      25% { margin-left: -100%; }
+      45% { margin-left: -100%; }
+      50% { margin-left: -200%; }
+      70% { margin-left: -200%; }
+      75% { margin-left: -300%; }
+      100% { margin-left: -300%; }
+    }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 30px; }
+    .product { border: 1px solid #eee; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); text-align: center; background: white; }
+    .product img { width: 100%; height: 250px; object-fit: cover; }
+    .product h3 { margin: 10px 0 5px; }
+    .product p { margin: 5px 0; color: #777; }
+    .discount { color: red; font-weight: bold; }
+    .btn { display: inline-block; background: #6a1b9a; color: white; padding: 10px 20px; border-radius: 20px; margin: 10px 5px; text-decoration: none; font-weight: bold; }
+    .btn:hover { background: #d4af37; color: #6a1b9a; }
+    .btn.cod { background: #2e7d32; }
+    .btn.cod:hover { background: #d4af37; color: #2e7d32; }
+    footer { background: #6a1b9a; color: white; text-align: center; padding: 15px; font-size: 0.9em; margin-top: 40px; }
+    .popup { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); display: flex; justify-content: center; align-items: center; visibility: hidden; opacity: 0; transition: opacity 0.3s ease; }
+    .popup-content { background: white; padding: 30px; text-align: center; border-radius: 10px; max-width: 400px; }
+    .popup-content h2 { color: red; }
+    .popup-content button { margin-top: 20px; padding: 10px 20px; background: #6a1b9a; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    .popup.show { visibility: visible; opacity: 1; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Veloura</h1>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="slider">
+    <div class="slides">
+      <img src="https://via.placeholder.com/1400x450/6a1b9a/ffffff?text=40%25+OFF+Luxury+Sarees" alt="Slide 1">
+      <img src="https://via.placeholder.com/1400x450/d4af37/000000?text=70%25+OFF+Home+Decor" alt="Slide 2">
+      <img src="https://via.placeholder.com/1400x450/ff4081/ffffff?text=15%25+OFF+Beauty+Products" alt="Slide 3">
+      <img src="https://via.placeholder.com/1400x450/4caf50/ffffff?text=Cash+on+Delivery+Available" alt="Slide 4">
+    </div>
+  </div>
+
+  <section class="products" id="shop">
+    <div class="product">
+      <img src="https://via.placeholder.com/300x250" alt="Luxury Saree">
+      <h3>Luxury Saree</h3>
+      <p class="discount">40% OFF</p>
+      <a href="https://rzp.io/l/payment-link-saree" class="btn">Buy Online</a>
+      <a href="https://wa.me/919082641656" class="btn cod">Cash on Delivery</a>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/300x250" alt="Home Decor Set">
+      <h3>Home Decor Set</h3>
+      <p class="discount">70% OFF</p>
+      <a href="https://rzp.io/l/payment-link-decor" class="btn">Buy Online</a>
+      <a href="https://wa.me/919082641656" class="btn cod">Cash on Delivery</a>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/300x250" alt="Beauty Kit">
+      <h3>Beauty Kit</h3>
+      <p class="discount">15% OFF</p>
+      <a href="https://rzp.io/l/payment-link-beauty" class="btn">Buy Online</a>
+      <a href="https://wa.me/919082641656" class="btn cod">Cash on Delivery</a>
+    </div>
+  </section>
+
+  <section id="about" style="padding:30px; text-align:center;">
+    <h2>About Veloura</h2>
+    <p>Veloura is a luxury brand for every woman – from stunning sarees to beautiful home décor, jewelry, beauty products, and more. We bring elegance and quality to your doorstep with global delivery, COD options in India, and secure online payments.</p>
+  </section>
+
+  <section id="contact" style="padding:30px; text-align:center;">
+    <h2>Contact Us</h2>
+    <p>Address: Ghansoli, Navi Mumbai – 400701</p>
+    <p>Mobile: 9082641656</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Veloura | Luxury for Every Woman</p>
+  </footer>
+
+  <div class="popup" id="discountPopup">
+    <div class="popup-content">
+      <h2>Special Offer!</h2>
+      <p>Get up to 70% OFF on selected products today!</p>
+      <button onclick="closePopup()">Shop Now</button>
+    </div>
+  </div>
+
+  <script>
+    window.addEventListener('beforeunload', function (e) {
+      document.getElementById('discountPopup').classList.add('show');
+      e.preventDefault();
+      e.returnValue = '';
+    });
+    function closePopup() {
+      document.getElementById('discountPopup').classList.remove('show');
+    }
+  </script>
+</body>
+</html>
